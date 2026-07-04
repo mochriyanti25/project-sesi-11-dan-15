@@ -1,0 +1,13 @@
+
+--- KESIMPULAN ---
+1. Total play musik cenderung meningkat pada bulan Desember dan menurun
+   pada bulan Februari, menunjukkan adanya pola musiman dalam kebiasaan
+   mendengarkan musik (misalnya lonjakan saat libur akhir/awal tahun).
+2. Lagu "Kopi Senja" merupakan lagu dengan jumlah play tertinggi,
+   menunjukkan lagu tersebut paling diminati pendengar sepanjang tahun.
+3. Genre "Pop" memberikan kontribusi play terbesar dibanding
+   genre lain, mengindikasikan preferensi mayoritas pendengar terhadap
+   genre tersebut.
+4. Rata-rata jumlah play per data adalah 2,737, dengan rentang
+   dari 821 hingga 7,433, menunjukkan variasi popularitas
+   yang cukup besar antar lagu.
